@@ -1,0 +1,11 @@
+# temporary render harnesses used when screenshotting the page
+_render-check.html
+_rc-*.html
+
+# OS / editor cruft
+Thumbs.db
+desktop.ini
+.DS_Store
+*.swp
+.vscode/
+.idea/

@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AFNAAN Institute — Rooted in the Qur'an. Flourishing in Faith.</title>
+<meta name="description" content="AFNAAN Institute guides Muslim sisters through structured Qur'an memorization, consistent revision and compassionate mentorship. Certified female tutors, flexible class times, students worldwide.">
+<meta name="theme-color" content="#fbf6ef" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#2e0c03" media="(prefers-color-scheme: dark)">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="AFNAAN Institute — Rooted in the Qur'an. Flourishing in Faith.">
+<meta property="og:description" content="Online Qur'an memorization for Muslim sisters. Certified female tutors, personalised plans and a revision system that keeps what you memorise.">
+<meta property="og:image" content="images/hero-quran-window.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%233a270d'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='19' fill='%23facb8d' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Lora:wght@400;600&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap">
+<link rel="stylesheet" href="styles.css">
+
+<!-- Resolve the theme before first paint, so a dark visitor never sees a
+     white flash. Runs synchronously and on purpose. -->
+<script>
+(function () {
+  var t;
+  try { t = localStorage.getItem('afnaan.theme'); } catch (e) { t = null; }
+  if (t !== 'light' && t !== 'dark') {
+    t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  }
+  document.documentElement.setAttribute('data-theme', t);
+})();
+</script>
+</head>
+<body>
+
+<a class="skip-link" href="#top">Skip to content</a>
+
+<header class="site-header">
+  <nav class="site-nav" aria-label="Primary">
+    <a class="brand" href="#top">
+      <span class="brand__name">AFNAAN</span>
+      <span class="brand__sub">Institute</span>
+    </a>
+
+    <button class="icon-btn theme-toggle" type="button" aria-pressed="false" aria-label="Switch to dark theme" title="Switch theme">
+      <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"
+           stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M20.5 14.6A8.5 8.5 0 1 1 9.4 3.5a6.8 6.8 0 0 0 11.1 11.1Z"/>
+      </svg>
+      <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"
+           stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="12" cy="12" r="4.2"/>
+        <path d="M12 2.5v2.2M12 19.3v2.2M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6"/>
+      </svg>
+    </button>
+
+    <button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <div class="site-nav__links" id="nav-links" data-open="false">
+      <a href="#story">About</a>
+      <a href="#programs">Programs</a>
+      <a href="#why">Why AFNAAN</a>
+      <a href="#voices">Testimonials</a>
+      <a href="#faq">FAQ</a>
+      <a href="#enroll">Contact</a>
+      <a class="btn btn--sm btn--primary" href="https://wa.me/2348065056178" target="_blank" rel="noopener">Enroll</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+  <!-- ── Hero ───────────────────────────────────────────────────────────── -->
+  <section class="hero" id="top">
+    <div class="hero__copy">
+      <p class="hero__eyebrow rule-inline" data-reveal>Online Qur'an memorization &middot; Sisters only</p>
+      <h1 class="hero__title" data-reveal>Rooted in the Qur'an.<br><em>Flourishing</em> in Faith.</h1>
+      <p class="hero__lede" data-reveal>AFNAAN Institute guides Muslim sisters through structured memorization, consistent revision and compassionate mentorship — from the first ayah to the last.</p>
+      <div class="hero__actions" data-reveal>
+        <a class="btn btn--primary" href="https://wa.me/2348065056178" target="_blank" rel="noopener">Enroll now</a>
+        <a class="btn btn--secondary" href="#programs">Learn more</a>
+      </div>
+      <div class="hero__proof" data-reveal>
+        <span>Certified female tutors</span>
+        <span>Flexible class times</span>
+        <span>Students worldwide</span>
+      </div>
+    </div>
+
+    <div class="hero__figure" data-reveal>
+      <div class="hero__plate plate">
+        <img src="images/hero-quran-window.jpg" width="1400" height="2100"
+             alt="A sister in hijab reading from an open Mushaf beside a window in soft daylight">
+      </div>
+      <blockquote class="hero__quote">
+        <p>&ldquo;Every verse memorized is another branch of faith.&rdquo;</p>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- ── Why AFNAAN ─────────────────────────────────────────────────────── -->
+  <section id="why" class="divider-top divider-bottom">
+    <div class="shell section">
+      <div class="why__grid">
+        <div data-reveal>
+          <p class="kicker">Why AFNAAN</p>
+          <h2 class="why__heading">An institute built around the student, not the timetable.</h2>
+          <p class="muted" style="font-size:15px;line-height:1.8;margin:0">Small attention, patient correction, and a revision system that keeps what you memorize from slipping away.</p>
+        </div>
+
+        <div class="why__list">
+          <div class="benefit" data-reveal>
+            <span class="benefit__num">01</span>
+            <div>
+              <h3>Certified tutors</h3>
+              <p>Female teachers with ijazah-track training and years of experience correcting recitation gently.</p>
+            </div>
+          </div>
+          <div class="benefit" data-reveal>
+            <span class="benefit__num">02</span>
+            <div>
+              <h3>Personalized learning</h3>
+              <p>Your plan is written for your level, your memory and the hours you actually have.</p>
+            </div>
+          </div>
+          <div class="benefit" data-reveal>
+            <span class="benefit__num">03</span>
+            <div>
+              <h3>Flexible class times</h3>
+              <p>Mornings, evenings and weekends — arranged around study, work and family.</p>
+            </div>
+          </div>
+          <div class="benefit" data-reveal>
+            <span class="benefit__num">04</span>
+            <div>
+              <h3>A real revision system</h3>
+              <p>Scheduled murajaah so earlier portions stay firm while new ones are added.</p>
+            </div>
+          </div>
+          <div class="benefit" data-reveal>
+            <span class="benefit__num">05</span>
+            <div>
+              <h3>Affordable plans</h3>
+              <p>Fee options discussed privately, with the intention of keeping the Qur&rsquo;an accessible.</p>
+            </div>
+          </div>
+          <div class="benefit" data-reveal>
+            <span class="benefit__num">06</span>
+            <div>
+              <h3>Online, worldwide</h3>
+              <p>Sisters join from any country; all you need is a quiet corner and a connection.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Programs ───────────────────────────────────────────────────────── -->
+  <section id="programs" class="shell section--tall">
+    <div class="section__head" data-reveal>
+      <div>
+        <p class="kicker">Our programs</p>
+        <h2 class="section__title">Five paths, one destination.</h2>
+      </div>
+      <p class="section__aside">Each begins with an assessment, so you start exactly where you are — whether that is the Arabic letters or your final juz.</p>
+    </div>
+
+    <div class="programs">
+      <article class="program" data-reveal>
+        <span class="program__num">I</span>
+        <h3>Qur&rsquo;an Memorization</h3>
+        <p>The core hifdh path — daily portions, careful correction, and a target set with your tutor.</p>
+        <span class="program__meta">All levels</span>
+      </article>
+      <article class="program" data-reveal>
+        <span class="program__num">II</span>
+        <h3>Revision Program</h3>
+        <p>For sisters who have memorized before: rebuild, strengthen and hold what you already carry.</p>
+        <span class="program__meta">Returning students</span>
+      </article>
+      <article class="program" data-reveal>
+        <span class="program__num">III</span>
+        <h3>Tajweed</h3>
+        <p>Rules and application, so recitation is not only remembered but beautifully pronounced.</p>
+        <span class="program__meta">Foundational</span>
+      </article>
+      <article class="program" data-reveal>
+        <span class="program__num">IV</span>
+        <h3>Beginner Hifdh</h3>
+        <p>Arabic letters, fluent reading, then a first surah — for those starting from zero.</p>
+        <span class="program__meta">From the beginning</span>
+      </article>
+      <article class="program" data-reveal>
+        <span class="program__num">V</span>
+        <h3>One-on-One Sessions</h3>
+        <p>Private lessons with undivided attention, at a pace decided entirely by you.</p>
+        <span class="program__meta">Private</span>
+      </article>
+
+      <div class="program--fees">
+        <p>Affordable plans, arranged with your family in mind.</p>
+        <a class="btn btn--md btn--onDark" href="https://wa.me/2348065056178" target="_blank" rel="noopener">Ask about fees</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── The learning journey ───────────────────────────────────────────── -->
+  <section class="divider-top section--tint">
+    <div class="shell section">
+      <div class="journey__intro" data-reveal>
+        <p class="kicker">The learning journey</p>
+        <h2>From your first message to your final revision.</h2>
+      </div>
+
+      <ol class="journey" style="list-style:none;margin:0;padding:0">
+        <li class="step" data-reveal>
+          <div class="step__track"><span class="step__dot"></span><span class="step__line"></span></div>
+          <span class="step__num">01</span>
+          <h4>Enroll</h4>
+          <p>A short message on WhatsApp begins the process.</p>
+        </li>
+        <li class="step" data-reveal>
+          <div class="step__track"><span class="step__dot"></span><span class="step__line"></span></div>
+          <span class="step__num">02</span>
+          <h4>Assessment</h4>
+          <p>A gentle reading and memory check with a tutor.</p>
+        </li>
+        <li class="step" data-reveal>
+          <div class="step__track"><span class="step__dot"></span><span class="step__line"></span></div>
+          <span class="step__num">03</span>
+          <h4>Learning plan</h4>
+          <p>Level, portion size and weekly rhythm agreed together.</p>
+        </li>
+        <li class="step" data-reveal>
+          <div class="step__track"><span class="step__dot"></span><span class="step__line"></span></div>
+          <span class="step__num">04</span>
+          <h4>Weekly classes</h4>
+          <p>Consistent sessions with the same tutor throughout.</p>
+        </li>
+        <li class="step" data-reveal>
+          <div class="step__track"><span class="step__dot"></span><span class="step__line"></span></div>
+          <span class="step__num">05</span>
+          <h4>Revision</h4>
+          <p>Scheduled murajaah keeps every juz secure.</p>
+        </li>
+        <li class="step" data-reveal>
+          <div class="step__track"><span class="step__dot"></span><span class="step__line"></span></div>
+          <span class="step__num">06</span>
+          <h4>Completion</h4>
+          <p>Portions certified, and a plan for holding them for life.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ── The story behind the name (two variants) ───────────────────────── -->
+  <section id="story">
+
+    <!-- Variant A — dark -->
+    <div class="story-variant story-a deep-ground" data-variant="A">
+      <div class="shell story-a__inner">
+        <div class="story-a__head" data-reveal>
+          <p class="kicker kicker--onDark">The story behind the name</p>
+          <div class="ayah-ref">
+            <span></span>
+            <span class="ayah-ref__num">55 : 48</span>
+            <span></span>
+          </div>
+          <p class="ayah" dir="rtl" lang="ar">ذَوَاتَا أَفْنَانٍ</p>
+          <p class="ayah-translation">&ldquo;Possessing spreading branches.&rdquo;</p>
+          <p class="ayah-source">Surah Ar-Rahman</p>
+        </div>
+
+        <div class="story-a__cols">
+          <div data-reveal>
+            <p class="story-a__lead">Afnaan (أفنان) means branches that spread — the sign of a tree with deep roots.</p>
+            <p class="story-a__body justify">Every student begins as a seed: one ayah, then another. What is planted quietly in the morning becomes, over months of patient revision, something rooted — unmoved by a busy week or a difficult season.</p>
+          </div>
+          <div data-reveal>
+            <p class="story-a__body justify">And roots, in time, become visible above the ground. The fruits of memorization show in a sister's prayer, her character, her patience, the way she carries the Book through an ordinary day. That is what we are cultivating here — not a certificate, but a life shaped by what it holds.</p>
+            <div class="story-a__sig">
+              <span></span>
+              <em>Rooted in the Qur'an. Flourishing in Faith.</em>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Variant B — light -->
+    <div class="story-variant story-b" data-variant="B" hidden>
+      <div class="shell story-b__inner">
+        <div class="story-b__rail" data-reveal>
+          <p class="kicker">The story behind the name</p>
+
+          <div class="ayah-card plate">
+            <p class="ayah" dir="rtl" lang="ar">ذَوَاتَا أَفْنَانٍ</p>
+            <span class="ayah-card__rule"></span>
+            <p class="ayah-card__translation">&ldquo;Possessing spreading branches.&rdquo;</p>
+            <p class="ayah-card__source">Surah Ar-Rahman 55:48</p>
+          </div>
+
+          <div class="story-b__photo plate">
+            <img src="images/story-calligraphy.jpg" width="1100" height="1650"
+                 alt="Arabic calligraphy beside two arched mosque windows in quiet daylight">
+          </div>
+        </div>
+
+        <div>
+          <h2 class="story-b__title" data-reveal>A seed, then roots,<br>then branches.</h2>
+
+          <div class="stanza" data-reveal>
+            <div><span class="stanza__label">The seed</span></div>
+            <div>
+              <p class="stanza__lead">It begins with one ayah.</p>
+              <p class="stanza__body justify">No student arrives holding the whole Book. They arrive with a single verse, learned carefully, repeated until it settles. Then another. The pace is unhurried on purpose — what is planted shallow does not last a season.</p>
+            </div>
+          </div>
+          <div class="stanza" data-reveal>
+            <div><span class="stanza__label">The roots</span></div>
+            <div>
+              <p class="stanza__lead">Revision is what makes it hold.</p>
+              <p class="stanza__body justify">Memorization without murajaah is a branch cut from its tree. Our revision system returns you to earlier portions on a schedule, so a busy week or a difficult month does not undo months of work.</p>
+            </div>
+          </div>
+          <div class="stanza" data-reveal>
+            <div><span class="stanza__label">The branches</span></div>
+            <div>
+              <p class="stanza__lead">And then the fruit becomes visible.</p>
+              <p class="stanza__body justify">Afnaan means branches that spread. What is rooted in the heart shows above the ground: in prayer, in character, in patience, in the way a sister carries the Qur&rsquo;an through an ordinary day.</p>
+            </div>
+          </div>
+
+          <p class="story-b__sig" data-reveal>Rooted in the Qur'an. Flourishing in Faith.</p>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ── Mission & vision ───────────────────────────────────────────────── -->
+  <section class="divider-top">
+    <div class="shell section">
+      <div class="pillars">
+        <div data-reveal>
+          <p class="kicker" style="margin-bottom:20px">Our mission</p>
+          <p class="pillar__statement">To nurture Muslim sisters through structured memorization, consistent revision and compassionate guidance.</p>
+          <p class="pillar__body justify">We believe every verse memorized is another branch of faith, knowledge and closeness to Allah — and that the work of holding the Qur'an deserves teachers who are both qualified and kind.</p>
+        </div>
+
+        <div class="pillars__rule" aria-hidden="true"></div>
+
+        <div data-reveal>
+          <p class="kicker" style="margin-bottom:20px">Our vision</p>
+          <p class="pillar__statement">A generation of Muslim women whose lives flourish through a lasting relationship with the Qur'an.</p>
+          <p class="pillar__body justify">Not memorization for a season, but a companionship with the Book that outlives the programme — carried into homes, families and communities across the world.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Testimonials ───────────────────────────────────────────────────── -->
+  <section id="voices" class="divider-top section--tint">
+    <div class="shell section">
+      <div class="voices__head" data-reveal>
+        <p class="kicker">In their words</p>
+        <span class="voices__head-rule"></span>
+        <span class="voices__note">Placeholder — to be replaced with real quotes</span>
+      </div>
+
+      <div class="voices">
+        <figure class="voice" data-reveal>
+          <blockquote>I had started and stopped three times before. Here the plan was small enough to actually keep.</blockquote>
+          <figcaption>Placeholder — student quote</figcaption>
+        </figure>
+        <figure class="voice" data-reveal>
+          <blockquote>My tutor corrected the same letter with me for two weeks without once making me feel slow.</blockquote>
+          <figcaption>Placeholder — student quote</figcaption>
+        </figure>
+        <figure class="voice" data-reveal>
+          <blockquote>Revision was the part I always skipped. Having it scheduled changed everything.</blockquote>
+          <figcaption>Placeholder — student quote</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FAQ ────────────────────────────────────────────────────────────── -->
+  <section id="faq" class="divider-top">
+    <div class="shell section">
+      <div class="faq__grid">
+        <div class="faq__rail" data-reveal>
+          <p class="kicker">Questions</p>
+          <h2>Before you enrol.</h2>
+          <p>Anything not answered here, message us on WhatsApp — a sister from the team will reply.</p>
+        </div>
+
+        <div class="faq" data-faq>
+          <div class="faq__item">
+            <h3 style="margin:0"><button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-a-1">
+              <span>Do I need to know Arabic before I start?</span><span class="faq__sign" aria-hidden="true">+</span>
+            </button></h3>
+            <div class="faq__a" id="faq-a-1" role="region"><div>
+              <p>No. Beginner students start with the letters and correct pronunciation, and only move to memorization once reading is steady.</p>
+            </div></div>
+          </div>
+
+          <div class="faq__item">
+            <h3 style="margin:0"><button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-a-2">
+              <span>Are all the tutors female?</span><span class="faq__sign" aria-hidden="true">+</span>
+            </button></h3>
+            <div class="faq__a" id="faq-a-2" role="region"><div>
+              <p>Yes. AFNAAN is for sisters, taught by certified female tutors throughout.</p>
+            </div></div>
+          </div>
+
+          <div class="faq__item">
+            <h3 style="margin:0"><button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-a-3">
+              <span>How long is a class, and how often?</span><span class="faq__sign" aria-hidden="true">+</span>
+            </button></h3>
+            <div class="faq__a" id="faq-a-3" role="region"><div>
+              <p>Sessions are arranged around your availability — mornings, evenings or weekends — and your plan sets how many days a week you meet your tutor.</p>
+            </div></div>
+          </div>
+
+          <div class="faq__item">
+            <h3 style="margin:0"><button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-a-4">
+              <span>What if I have memorized before and forgotten?</span><span class="faq__sign" aria-hidden="true">+</span>
+            </button></h3>
+            <div class="faq__a" id="faq-a-4" role="region"><div>
+              <p>That is common. The revision programme is built for exactly this: we assess what remains, then rebuild it before adding anything new.</p>
+            </div></div>
+          </div>
+
+          <div class="faq__item">
+            <h3 style="margin:0"><button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-a-5">
+              <span>Which platform are classes held on?</span><span class="faq__sign" aria-hidden="true">+</span>
+            </button></h3>
+            <div class="faq__a" id="faq-a-5" role="region"><div>
+              <p>Classes are one-to-one online, at a time confirmed with your tutor when you enrol.</p>
+            </div></div>
+          </div>
+
+          <div class="faq__item">
+            <h3 style="margin:0"><button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-a-6">
+              <span>I live in a different timezone. Is that a problem?</span><span class="faq__sign" aria-hidden="true">+</span>
+            </button></h3>
+            <div class="faq__a" id="faq-a-6" role="region"><div>
+              <p>No. Students join from across the world and tutors are scheduled to match your local time.</p>
+            </div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Enrol ──────────────────────────────────────────────────────────── -->
+  <section id="enroll" class="enroll deep-ground">
+    <div class="shell enroll__inner">
+      <div data-reveal>
+        <p class="kicker kicker--onDark" style="margin-bottom:22px">Registration</p>
+        <h2>Begin with one ayah.</h2>
+        <p class="enroll__lede">Send us a message and we will arrange your assessment, match you with a tutor and set a schedule that fits your week.</p>
+
+        <div class="enroll__actions">
+          <a class="btn btn--solid" href="https://wa.me/2348065056178" target="_blank" rel="noopener">Register on WhatsApp</a>
+          <a class="btn btn--outlineLight" href="#programs">See programmes</a>
+        </div>
+
+        <dl class="enroll__details">
+          <div>
+            <dt>WhatsApp</dt>
+            <dd><a href="https://wa.me/2348065056178" target="_blank" rel="noopener">+234 806 505 6178</a></dd>
+          </div>
+          <div>
+            <dt>Instagram</dt>
+            <dd><a href="https://instagram.com/afnan_institite" target="_blank" rel="noopener">@afnan_institite</a></dd>
+          </div>
+          <div>
+            <dt>Classes</dt>
+            <dd>Online, worldwide</dd>
+          </div>
+        </dl>
+      </div>
+
+      <figure class="enroll__qr" data-reveal>
+        <div class="enroll__qr-plate">
+          <img src="images/qr-whatsapp.png" width="190" height="190"
+               alt="QR code linking to the AFNAAN Institute WhatsApp registration">
+        </div>
+        <figcaption>Scan to register</figcaption>
+      </figure>
+    </div>
+  </section>
+
+</main>
+
+<!-- ── Footer ───────────────────────────────────────────────────────────── -->
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <div>
+      <div class="brand">
+        <span class="brand__name" style="font-size:21px">AFNAAN</span>
+        <span class="brand__sub">Institute</span>
+      </div>
+      <p class="site-footer__tagline">Rooted in the Qur'an. Flourishing in Faith.</p>
+    </div>
+
+    <div class="footer-col">
+      <span class="footer-col__title">Institute</span>
+      <a href="#story">About</a>
+      <a href="#programs">Programs</a>
+      <a href="#why">Why AFNAAN</a>
+      <a href="#faq">FAQ</a>
+    </div>
+
+    <div class="footer-col">
+      <span class="footer-col__title">Contact</span>
+      <a href="https://wa.me/2348065056178" target="_blank" rel="noopener">WhatsApp &mdash; +234 806 505 6178</a>
+      <a href="https://instagram.com/afnan_institite" target="_blank" rel="noopener">Instagram</a>
+      <span>Sisters only</span>
+    </div>
+  </div>
+
+  <div class="site-footer__legal">
+    <div>
+      <span>&copy; 2026 AFNAAN Institute</span>
+      <span>Online Qur'an memorization for Muslim sisters</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Story-section layout chooser, carried over from the design file. This only
+     swaps the "story behind the name" section between its two layouts — it is
+     not the theme switch, which lives in the header. -->
+<div class="variant-switch" role="group" aria-label="Story section layout">
+  <span class="variant-switch__label">Story layout</span>
+  <button type="button" data-pick="A" aria-pressed="true">Verse first</button>
+  <button type="button" data-pick="B" aria-pressed="false">Side by side</button>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
